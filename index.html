@@ -1,0 +1,885 @@
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kaviena | Business Intelligence &amp; AI Engineering Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Inter:wght@100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Sora:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "on-secondary": "#002e6a",
+                        "error-container": "#93000a",
+                        "on-primary-fixed-variant": "#004e5a",
+                        "background": "#0c1324",
+                        "secondary": "#adc6ff",
+                        "secondary-container": "#0566d9",
+                        "on-tertiary-container": "#3842ab",
+                        "on-tertiary": "#131e8c",
+                        "on-primary-container": "#005763",
+                        "primary-fixed": "#a2eeff",
+                        "surface-container-high": "#23293c",
+                        "primary-fixed-dim": "#2fd9f4",
+                        "tertiary-container": "#b6bcff",
+                        "surface-bright": "#33394c",
+                        "surface-container": "#191f31",
+                        "surface-tint": "#2fd9f4",
+                        "on-primary-fixed": "#001f25",
+                        "on-surface-variant": "#bbc9cd",
+                        "on-secondary-fixed": "#001a42",
+                        "on-tertiary-fixed": "#000767",
+                        "surface-container-low": "#151b2d",
+                        "outline": "#859397",
+                        "inverse-primary": "#006877",
+                        "tertiary-fixed-dim": "#bdc2ff",
+                        "primary": "#8aebff",
+                        "surface-container-highest": "#2e3447",
+                        "outline-variant": "#3c494c",
+                        "on-tertiary-fixed-variant": "#2f3aa3",
+                        "surface": "#0c1324",
+                        "on-surface": "#dce1fb",
+                        "secondary-fixed": "#d8e2ff",
+                        "surface-variant": "#2e3447",
+                        "surface-container-lowest": "#070d1f",
+                        "inverse-surface": "#dce1fb",
+                        "on-primary": "#00363e",
+                        "tertiary": "#d8daff",
+                        "on-secondary-fixed-variant": "#004395",
+                        "primary-container": "#22d3ee",
+                        "on-background": "#dce1fb",
+                        "surface-dim": "#0c1324",
+                        "error": "#ffb4ab",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "inverse-on-surface": "#2a3043",
+                        "on-secondary-container": "#e6ecff",
+                        "tertiary-fixed": "#e0e0ff",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Sora"],
+                        "headline-lg-mobile": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "label-md": ["JetBrains Mono"],
+                        "headline-md": ["Sora"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Sora"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0c1324;
+            color: #dce1fb;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-top-color: rgba(255, 255, 255, 0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(34, 211, 238, 0.4);
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.1);
+            transform: translateY(-4px);
+        }
+        .cyan-glow {
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, #22d3ee, transparent);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0c1324; }
+        ::-webkit-scrollbar-thumb { background: #191f31; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #22d3ee; }
+
+        #spark-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- Neural Network Shader Background -->
+<!-- STITCH_SHADER_START:ANIMATION_17 class="fixed inset-0 w-full h-full -z-10" -->
+<div class="fixed inset-0 w-full h-full -z-10" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_17" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_17');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+
+varying vec2 v_texCoord;
+
+float hash(vec2 p) {
+    p = fract(p * vec2(123.34, 456.21));
+    p += dot(p, p + 45.32);
+    return fract(p.x * p.y);
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    vec2 pos = uv * 5.0;
+    
+    // Base color: Deep navy from design system
+    vec3 color = vec3(0.04, 0.07, 0.14); 
+    
+    // Grid-based star/constellation logic
+    vec2 g_id = floor(pos);
+    vec2 g_uv = fract(pos) - 0.5;
+    
+    float m = 0.0;
+    float t = u_time * 0.4;
+    
+    for(int y=-1; y<=1; y++) {
+        for(int x=-1; x<=1; x++) {
+            vec2 offset = vec2(float(x), float(y));
+            float n = hash(g_id + offset);
+            
+            // Randomly move nodes slightly
+            vec2 p = offset + vec2(sin(n * 10.0 + t), cos(n * 7.0 + t)) * 0.3;
+            float d = length(g_uv - p);
+            
+            // Star/Node glow
+            float star = 0.004 / d;
+            star *= smoothstep(0.1, 0.6, n); // Only show some stars
+            m += star;
+            
+            // Connections (constellation lines)
+            for(int j=-1; j<=1; j++) {
+                for(int i=-1; i<=1; i++) {
+                    if(i==0 && j==0) continue;
+                    vec2 offset2 = vec2(float(i), float(j));
+                    float n2 = hash(g_id + offset + offset2);
+                    if(n2 < 0.4) continue; 
+                    
+                    vec2 p2 = offset + offset2 + vec2(sin(n2 * 10.0 + t), cos(n2 * 7.0 + t)) * 0.3;
+                    
+                    float line_dist = length(p - p2);
+                    if(line_dist < 1.4) {
+                        vec2 pa = g_uv - p;
+                        vec2 ba = p2 - p;
+                        float h = clamp(dot(pa, ba)/dot(ba, ba), 0.0, 1.0);
+                        float line = length(pa - ba * h);
+                        float intensity = smoothstep(0.012, 0.0, line) * (1.0 - line_dist / 1.4);
+                        
+                        // Pulsing "data flow" twinkle along lines
+                        float twinkle = sin(h * 10.0 - t * 3.0) * 0.5 + 0.5;
+                        m += intensity * 0.2 * twinkle;
+                    }
+                }
+            }
+        }
+    }
+    
+    // Cyan/Blue accent from design system
+    vec3 accent = vec3(0.13, 0.83, 0.93); 
+    color += m * accent;
+    
+    // Ambient "space" noise
+    color += hash(uv + t) * 0.015;
+    
+    // Mouse interaction - subtle ripple
+    float mouse_dist = length(uv - u_mouse / u_resolution);
+    color += (0.02 / (mouse_dist + 0.1)) * accent * 0.5;
+
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_17 -->
+<!-- Spark Cursor Overlay -->
+<canvas id="spark-canvas"></canvas>
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/5 backdrop-blur-xl border-b border-white/10 shadow-[0px_0px_20px_rgba(34,211,238,0.2)]">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md font-extrabold text-primary tracking-tighter">Kaviena Sharon</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#experience">Experience</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#projects">Projects</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#skills">Skills</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#education">Education</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+<a class="bg-primary-container text-on-primary-container font-bold px-6 py-2 rounded-full hover:scale-105 active:scale-95 transition-transform cyan-glow text-center inline-block" href="#contact">
+                Connect
+            </a>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background"></div>
+</div>
+<div class="container mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter relative z-10"><div class="md:col-span-5 relative flex items-end">
+<div class="relative w-full aspect-square md:aspect-auto md:h-[600px] overflow-hidden rounded-3xl group">
+<img class="w-full h-full object-contain transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLrbU68VT8dkMos9ADF0IBxafZIhFamRizfIsiQwt7QFiKBQmSlrm5PPBCkbUjasQzX1k44iBbl3SMWBEunCepP5Z2mFUJfdf0xwFcMkTKeXP23r0QDxcH7UroHG89x991c4ssp0g3WGnEj4W8LXpKcqg8774VkB-1QEra14Ty1HxR-I4lIYbgLuorXdo5eve81r6mut-NW48Rl-TY52IQXIyjoipyK2-a4LBI8mJF47LTZIfznsSdXSM-faf7jngZiukrNO2OSf4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8 p-6 glass-card rounded-2xl border-primary/30 transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<div>
+<p class="font-label-sm text-primary uppercase">Current Focus</p>
+<p class="font-headline-md text-white text-[1.25rem]">AI Agents &amp; Real-Time Analytics</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center">
+<span class="font-label-md text-primary mb-4 tracking-widest uppercase">Intelligent Frontier</span>
+<h1 class="font-display-lg text-display-lg mb-6 leading-tight">
+                        Kaviena: The Nexus of <span class="text-primary-container">Business Intelligence</span> &amp; AI Engineering
+                    </h1>
+<p class="font-body-lg text-on-surface-variant max-w-xl mb-10">
+                        Aspiring Business Analytics professional specializing in AI-driven solutions and data-driven strategies. Transforming complex data landscapes into actionable strategic insights.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary-container text-on-primary-container font-bold px-8 py-4 rounded-xl hover:scale-105 active:scale-95 transition-all cyan-glow">
+                            View Portfolio
+                        </button>
+<button class="border border-primary-container text-primary-container font-bold px-8 py-4 rounded-xl backdrop-blur-md hover:bg-primary-container/10 transition-all">
+                            Download Resume
+                        </button>
+</div>
+</div></div>
+</section>
+<!-- Professional Experience -->
+<section class="py-24 bg-surface-container-lowest/50 backdrop-blur-sm" id="experience">
+<div class="container mx-auto px-margin-desktop max-w-container-max">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Professional Experience</h2>
+<div class="h-1 w-24 bg-primary rounded-full"></div>
+</div>
+<div class="relative pl-8 md:pl-12 space-y-12">
+<div class="absolute left-[3px] md:left-[5px] top-0 bottom-0 w-1 timeline-line"></div>
+<!-- Suttons Group -->
+<div class="relative group">
+<div class="absolute -left-[35px] md:-left-[43px] w-6 h-6 rounded-full bg-background border-2 border-primary-container group-hover:scale-150 transition-transform duration-300 cyan-glow z-10"></div>
+<div class="glass-card p-8 rounded-2xl md:ml-6 max-w-4xl">
+<div class="flex flex-col md:flex-row justify-between mb-4">
+<div>
+<h3 class="font-headline-md text-headline-md-mobile text-primary">Asset Management Data Analyst - Industry Dissertation Project</h3>
+<p class="font-body-lg text-on-surface">Suttons Group LTD - Liverpool, UK</p>
+</div>
+<span class="font-label-md text-on-surface-variant mt-2 md:mt-0">June 2025 - September 2025</span>
+</div>
+<ul class="space-y-3 text-on-surface-variant font-body-md">
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="check_circle">check_circle</span>Developed a simulation model for tank container flow across global depots to analyze and optimize asset utilization.</li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="check_circle">check_circle</span><div class="">Evaluated inventory dynamics using operational datasets and customer demurrage patterns to identify inefficiencies and improve</div><div class="">regional resource allocation.</div></li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="check_circle">check_circle</span>Applied data analytics tools (Excel, Python) to support decision-making under fluctuating market demands.</li>
+</ul>
+</div>
+</div>
+<!-- Comillas -->
+<div class="relative group">
+<div class="absolute -left-[35px] md:-left-[43px] w-6 h-6 rounded-full bg-background border-2 border-primary-container group-hover:scale-150 transition-transform duration-300 cyan-glow z-10"></div>
+<div class="glass-card p-8 rounded-2xl md:ml-6 max-w-4xl">
+<div class="flex flex-col md:flex-row justify-between mb-4">
+<div>
+<h3 class="font-headline-md text-headline-md-mobile text-primary">International Collaborative Research Assistant</h3>
+<p class="font-body-lg text-on-surface">Comillas Pontifical University - Madrid, Spain</p>
+</div>
+<span class="font-label-md text-on-surface-variant mt-2 md:mt-0">June 2023 - July 2023</span>
+</div>
+<p class="font-body-md text-on-surface mb-4 italic">iRider Project:  Biomechanical Analysis on E-scooter Riders</p>
+<ul class="space-y-3 text-on-surface-variant font-body-md">
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="memory">memory</span>Designed and implemented a real-time data pipeline to process sensor and camera data for biomechanical evaluation.</li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="description">description</span>Developed an AI-powered vision system using LiDAR point clouds and image processing techniques, showcasing the potential
+of machine learning in hardware-assisted systems.</li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="settings_input_component">settings_input_component</span><div class="">Gained hands-on experience with data preprocessing, integration of heterogeneous datasets, and machine learning models for pattern recognition and predictive analytics.</div></li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0">emoji_events</span><div class="">Achievements: Co-authored a research paper presented at the IEEE Applied Sensing Conference 2024 to an audience of 100 professionals, emphasizing the irider insights</div></li></ul>
+</div>
+</div>
+<!-- Royal Enfield -->
+<div class="relative group">
+<div class="absolute -left-[35px] md:-left-[43px] w-6 h-6 rounded-full bg-background border-2 border-primary-container group-hover:scale-150 transition-transform duration-300 cyan-glow z-10"></div>
+<div class="glass-card p-8 rounded-2xl md:ml-6 max-w-4xl">
+<div class="flex flex-col md:flex-row justify-between mb-4">
+<div>
+<h3 class="font-headline-md text-headline-md-mobile text-primary">Software Quality Analyst Intern</h3>
+<p class="font-body-lg text-on-surface">Royal Enfield - Chennai, India</p>
+</div>
+<span class="font-label-md text-on-surface-variant mt-2 md:mt-0">October 2022 - April 2023</span>
+</div>
+<ul class="space-y-3 text-on-surface-variant font-body-md">
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="dashboard">dashboard</span><div class="">Collaborated with a team of 7 in the Product Platform team within the D&amp;A domain to ensure quality and functionality for</div><div class="">K-Dash, a motorbike rider's guidance system.</div></li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="bug_report">bug_report</span>Conducted functional and performance testing and utilized Python for data annotation to improve AI model testing.</li>
+<li class="flex gap-3"><span class="material-symbols-outlined text-primary flex-shrink-0" data-icon="analytics">analytics</span>Created dashboards using Tableau and Google Looker Studio to extract insights from extensive road test data.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Showcase -->
+<section class="py-24" id="projects">
+<div class="container mx-auto px-margin-desktop max-w-container-max">
+<div class="mb-16 flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-4">Featured Innovations</h2>
+<div class="h-1 w-24 bg-primary rounded-full"></div>
+</div>
+<p class="hidden md:block font-body-lg text-on-surface-variant max-w-md text-right">
+                        A selection of projects demonstrating technical mastery in NLP, Knowledge Management, and Optimization.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1: Legit Insights -->
+<div class="glass-card rounded-3xl overflow-hidden flex flex-col h-full group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A futuristic abstract visualization of neural network connections with glowing cyan lines and digital data streams, representing NLP and vector database technology in a dark minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrsDTf-7VPmIpk-198X8ewb9pEZbj9PnGnzrk-L_4oUipgzK1FExhNPWq71dFCldqXKkPuLHs3L1YFNl6SDzFlu5drc0aem-ocg4C6mZg9j1iGBQiU2EUuO2d8fdk3y4DTD1GviZFkEVaqu781mFTRrvgVcO3Y_PTKHAOMETNupHFm6ASVNymRbEzHpEuG_RVakBClP-sPS2IP5p02wK-NMvmGbICCiyRHQqhNQCe6HjcQwJ_RFpnPV_EZ1geRs5ZGIFmLoVs9pq8"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-primary/20 backdrop-blur-md border border-primary/30 rounded-full font-label-sm text-primary">NLP</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="font-headline-md text-2xl mb-4">Legit Insight</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Legal AI platform leveraging LLM-powered chatbots for contextual Q&amp;A, vector embedding search for semantic legal retrieval, and automated PDF extraction pipelines for streamlined document intelligence.</p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">BART</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Pinecone</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Python</span>
+</div>
+</div>
+</div>
+<!-- Project 2: Clarity KM -->
+<div class="glass-card rounded-3xl overflow-hidden flex flex-col h-full group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A sophisticated data visualization of a global network and knowledge management system with glowing nodes, representing Airbus global knowledge framework in a deep space setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqz-BWlHgaetCW1LovPgn70tYiqFkXtOCvZSyB3rIATZZ9xYAxdllhVqnwtaxry1um6n6VERF4cUxH0uSvJQe6g3QPcIQ4draPRq0BXIsni9VU3G9Cd5U_CaFbqykESDjV7VE6b9EWv-YGV0pcxKy5LoPeW-dNVJ1dSzPAxBiY3_ioC58SEFHmf38V1Z2Vmi1Iv8SlJICOo3E3ETaeft-_DyAsiKfY4VlkVvoieVLW2ejwVZa5SC3R-QFVHGUxH4l8fz256yMCkk4"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-secondary/20 backdrop-blur-md border border-secondary/30 rounded-full font-label-sm text-secondary">Award Winner</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="font-headline-md text-2xl mb-4">Clarity KM (Airbus)</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Winner of the 2nd Place Global Award at Airbus for creating a revolutionary Knowledge Management framework for industrial engineering.</p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Architecture</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">K-Mgmt</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Engineering</span>
+</div>
+</div>
+</div>
+<!-- Project 3: Container Relocation -->
+<div class="glass-card rounded-3xl overflow-hidden flex flex-col h-full group">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A high-tech digital twin of a shipping port with holographic containers and glowing algorithm lines, depicting K-means clustering and fuzzy logic for logistics optimization." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3nwICRGLs5T7MpjjIUNgeYDcTRczIdidGXyJqtt9z5GLDMmMFswOmwS7tfT794p1FrRWyTfO3DWDD-78OzZS2z-DO9WTMruqXaR-6ZFAx0NCmosAP8QI_osEMRuyqNxiQgX-YIyaHoEbX7WkQ6PLkSbK59wld_hUcUgHf_tHl2Zrd4ir3vfj2zAtOk_DqdYMGDw_KNvBFgQkAr0BGcydkX9s9rpZATCuR1a_4ZDN6v_CIzJC3tc6_pk_4sQk9AIt360h19Oel6ag"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-primary/20 backdrop-blur-md border border-primary/30 rounded-full font-label-sm text-primary">Optimization</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="font-headline-md text-2xl mb-4">Container Intelligence</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Integrated K-Means clustering and Fuzzy Inference Systems (FIS) to solve complex container relocation problems in maritime logistics.</p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">K-Means</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Fuzzy Logic</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Optimization</span>
+</div>
+</div>
+</div>
+<!-- Project 4: British Airways -->
+<div class="glass-card rounded-3xl overflow-hidden flex flex-col h-full group lg:col-span-1">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A sleek corporate intelligence dashboard showing sentiment analysis trends for British Airways, featuring elegant data charts and a midnight navy palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClPDJP0wqSq8FRaoNIgPJ5y5ipPJh-_nYFw6Y6gVIczVtNrk-wwXSlrIrH9hqUTpZIM-b5ZY_kLY4TUfTgp42djWLzpnfJzk5hemHemODOlDJyUaB46_q_yVm3oTo_rKuRQguALW6KYEBPyop6GSs6-bkmVm8C-rBHpTOl1HqzjAprzyPNBMKY3PR4-jtSwrCdULX9HKtwStHjugt2BoY5ggc3l9rWjlHgoi8RBOWIXg7UjsUnpLJP7TGiQPL_N26qE4jROebtyYQ"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-primary/20 backdrop-blur-md border border-primary/30 rounded-full font-label-sm text-primary">Analytics</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="font-headline-md text-2xl mb-4">Aviation Insights</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Designed Tableau sentiment analysis dashboards for British Airways to visualize real-time customer satisfaction metrics and flight patterns.</p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Tableau</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">BI</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Aviation</span>
+</div>
+</div>
+</div>
+<!-- Project 5: HealthBridge -->
+<div class="glass-card rounded-3xl overflow-hidden flex flex-col h-full group lg:col-span-2">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A modern medical interface with digital patient records and interconnected healthcare icons, representing a Salesforce-integrated healthcare platform with a clean high-tech design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7gdQq0NxbHmTaW9pvqwZG9FnU3GoVwxfkwo_tQ5BD3ih3Z-BYJ6mLQmNIfQLaIet5IBbAJvY-N4PWC5BAPaJwnK6_7nNlx2ufBR7KIuRaByLJ5wOHI0aCLYfuYeJbdV3Zb39TJ8nHQzp8HEOO2vy8UIICnZlpE6wfUWTWYKNf2-ied7HQvhZSdmkJLY1Drp20hO1ZKAV90AZbNCKGAwo7vO9LJUUpcFia5KDQrANnTOwSq2uNcXmKomodtrgOdiWiK259aLUHaDk"/>
+<div class="absolute top-4 right-4 px-3 py-1 bg-primary/20 backdrop-blur-md border border-primary/30 rounded-full font-label-sm text-primary">Salesforce</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<h4 class="font-headline-md text-2xl mb-4">HealthBridge CRM</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Full-scale Salesforce Admin/Developer project implementing Screen Flows, Apex triggers, and Lightning components for streamlined patient care management.</p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Salesforce</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">Apex</span>
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-primary">HealthTech</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills & Tech Stack -->
+<section class="py-24 bg-surface-container-low/50 backdrop-blur-sm relative overflow-hidden" id="skills">
+<div class="container mx-auto px-margin-desktop max-w-container-max relative z-10">
+<div class="mb-16 text-center">
+<h2 class="font-headline-lg text-headline-lg mb-4">Technical Arsenal</h2>
+<p class="font-body-lg text-on-surface-variant">The tools used to push the boundaries of intelligence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Languages & DBs -->
+<div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="database">database</span>
+<h3 class="font-headline-md text-2xl">Languages &amp; DBs</h3>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Python &amp; R</span>
+<span class="text-primary text-sm">Expert</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">SQL (MySQL)</span>
+<span class="text-primary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">MongoDB</span>
+<span class="text-primary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Pinecone Vector DB</span>
+<span class="text-primary text-sm">Specialist</span>
+</div>
+</div>
+</div>
+<!-- AI/ML -->
+<div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="psychology">psychology</span>
+<h3 class="font-headline-md text-2xl">AI &amp; Machine Learning</h3>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">TensorFlow / Keras</span>
+<span class="text-secondary text-sm">Expert</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">PyTorch / OpenCV</span>
+<span class="text-secondary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">NLP</span>
+<span class="text-secondary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Model Deployment</span>
+<span class="text-secondary text-sm">Expert</span>
+</div>
+</div>
+</div>
+<!-- BI & Platforms -->
+<div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="insights">insights</span>
+<h3 class="font-headline-md text-2xl">BI &amp; Platforms</h3>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Tableau / Qlik Sense</span>
+<span class="text-primary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Excel / Power BI</span>
+<span class="text-primary text-sm">Expert</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Looker Studio</span>
+<span class="text-primary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<span class="font-label-md">Salesforce Platform</span>
+<span class="text-primary text-sm">Admin/Dev</span>
+</div>
+</div>
+</div>
+<!-- Key Competencies -->
+<div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="star">star</span>
+<h3 class="font-headline-md text-2xl">Key Competencies</h3>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-md">Documentation</span>
+<span class="text-on-surface-variant text-xs mt-1">Authored IEEE technical docs</span>
+</div>
+<span class="text-secondary text-sm">Expert</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-md">Communication</span>
+<span class="text-on-surface-variant text-xs mt-1">Strategic business pitches</span>
+</div>
+<span class="text-secondary text-sm">Advanced</span>
+</div>
+<div class="p-4 glass-card rounded-xl flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-md">Strategy</span>
+<span class="text-on-surface-variant text-xs mt-1">Tech execution &amp; Stakeholders</span>
+</div>
+<span class="text-secondary text-sm">Expert</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Beyond the Data (Interests) -->
+<section class="py-24 bg-surface-container-lowest/50 backdrop-blur-sm" id="beyond">
+<div class="container mx-auto px-margin-desktop max-w-container-max">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Beyond the Data</h2>
+<div class="h-1 w-24 bg-primary rounded-full"></div>
+<p class="font-body-lg text-on-surface-variant mt-6">Exploring precision and perspective outside the technical landscape.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Photography -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<img alt="Professional photography of a modern camera on a tripod overlooking a scenic landscape" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChWGjBhyFlARW-paM9fWFPCklQhUd4jZxH4_7ScwFDTzEwBesfRSR_WmfPcz7VWdIjZUXUkvKK-bcIEhL1kyzSVT4YE_A-4Q1mIRbMU3RywjHIijIKluG6gB91chlTDvHClISJRJv_-SdKJGaMAd_GCHtqjxypQQPPW4iLvs5O0dTR0Ah4DrKJSPPIg7Bxxh27LmSMadTOSqXW6d3wIiR0V9IymoLnTgNOR3oo93RFagaXINVB0tUT9T41z5Y08yOv6hkipa9ZBXg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+</div>
+<div class="p-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="photo_camera">photo_camera</span>
+<h4 class="font-headline-md text-2xl">Photography</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Capturing cinematic perspectives and atmospheric landscapes through the lens of precision and lighting.</p>
+</div>
+</div>
+<!-- Archery -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<img alt="A professional recurve bow with an arrow notched, focused on the target" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6Hl28cLkknfgMtlzy8Bwug0xqTFNG7ZuUwTz7Ugp_T05Ue5Oj9Z5w7g1YYG2pAjepSxHFUegdsBfZCyoVWW3axWuICm3NBOG-WdEkm3GQlDHN82Su6jbdCxdR3j_1zStPsqa7hDu016_1CpK11t_zeXEcbwdxRd4p-17vlOfLSBs5si18ee0rpHXhqtutwKUfpYIihvVAo1bvesYYqplZ0D9bUYWYdZn9dRdjH_JZdui112RYkEtqgKWC8wc2qYsk8B6BtmWyuSg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+</div>
+<div class="p-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="target">target</span>
+<h4 class="font-headline-md text-2xl">Archery</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Mastering focus and consistency through traditional recurve archery, where technical form meets mental clarity.</p>
+</div>
+</div>
+<!-- Travel -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<img alt="Aesthetic travel composition with a passport, vintage map, and compass" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4U9SXTBIiMPPIW1bfFUrO5kKXWChSTg1r4-G7VkJRnsC117wY1rFITnYLqUtMM38LnVIGzixJcmmuN_M30-3Jr2vfcri0ZykO5vAniKhaKcroZCUYyjyk4dlioY7f0rsmF0eUL_N08ipMghdNx0RYSeQqpoj4LFDNUnqDXAAynDDVykbuf1CNLubLkutEsvBZ-HX3sU6M2F7dg_C3VL8YEigd-I3z7J1yhGHGWICTAoHD_GbIWCfxRHZaVqyDD2sQxx8WMd6A4oM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+</div>
+<div class="p-8">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="explore">explore</span>
+<h4 class="font-headline-md text-2xl">Travel</h4>
+</div>
+<p class="font-body-md text-on-surface-variant">Navigating global landscapes to find inspiration in diverse cultures and complex historical architectures.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Certifications -->
+<section class="py-24 bg-background/50 backdrop-blur-sm" id="education">
+<div class="container mx-auto px-margin-desktop max-w-container-max">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Academic Foundation</h2>
+<div class="space-y-8">
+<div class="glass-card p-8 rounded-3xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl" data-icon="school">school</span>
+</div>
+<h4 class="font-headline-md text-primary mb-2">Master of Science, Business Analytics &amp; Big Data</h4>
+<p class="font-body-lg text-on-surface">University of Liverpool, UK</p>
+<p class="font-label-sm text-on-surface-variant mt-2">Class of 2025</p>
+</div>
+<div class="glass-card p-8 rounded-3xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl" data-icon="engineering">engineering</span>
+</div>
+<h4 class="font-headline-md text-primary mb-2">Bachelor of Technology, Information Technology</h4>
+<p class="font-body-lg text-on-surface"> Loyola ICAM (Affiliated Anna University), India</p>
+<p class="font-label-sm text-on-surface-variant mt-2">Class of 2024</p>
+</div>
+</div>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Professional Badges</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 glass-card rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+</div>
+<span class="font-label-md">IBM AI Professional</span>
+</div>
+<div class="p-6 glass-card rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+</div>
+<span class="font-label-md">Google - Agile Project Management</span>
+</div>
+<div class="p-6 glass-card rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+</div>
+<span class="font-label-md">Salesforce Certified</span>
+</div>
+<div class="p-6 glass-card rounded-2xl flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+</div>
+<span class="font-label-md"> Business Analysis Foundations</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface-container-lowest/80 backdrop-blur-md" id="contact">
+<div class="container mx-auto px-margin-desktop max-w-container-max text-center">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Let's Interface</h2>
+<div class="h-1 w-24 bg-primary mx-auto rounded-full mb-8"></div>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Open to collaborations in AI Engineering, Business Intelligence projects, or strategic data consulting. Let's build the future of intelligence together.
+            </p>
+</div>
+<div class="flex flex-col md:flex-row justify-center gap-8 max-w-4xl mx-auto">
+<a class="flex-1 glass-card p-10 rounded-3xl group" href="mailto:kavienasharon@gmail.com">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="mail">mail</span>
+</div>
+<h3 class="font-headline-md text-white mb-2">Email Me</h3>
+<p class="text-primary-container font-label-md">kavienasharon@gmail.com</p>
+</a>
+<a class="flex-1 glass-card p-10 rounded-3xl group" href="https://linkedin.com/in/kavienasharon" target="_blank">
+<div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="person_search">person_search</span>
+</div>
+<h3 class="font-headline-md text-white mb-2">LinkedIn</h3>
+<p class="text-secondary-fixed-dim font-label-md">in/kavienasharon</p>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-white/5 py-12 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-6 md:mb-0">
+<div class="font-display-lg text-headline-md text-primary mb-2">Kaviena Sharon</div>
+<p class="font-body-md text-on-surface-variant">© 2026 Kaviena. Engineered for the Intelligent Frontier.</p>
+</div>
+<div class="flex space-x-8">
+<a class="text-on-surface-variant hover:text-secondary hover:translate-y-[-2px] transition-all" href="https://linkedin.com/in/kavienasharon" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary hover:translate-y-[-2px] transition-all" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary hover:translate-y-[-2px] transition-all" href="#">Resume</a>
+<a class="text-on-surface-variant hover:text-secondary hover:translate-y-[-2px] transition-all" href="#contact">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple intersection observer for reveal animations
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
+
+        // Spark Cursor Effect Implementation
+        (function() {
+            const canvas = document.getElementById('spark-canvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            
+            function syncSize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', syncSize);
+            syncSize();
+
+            class Particle {
+                constructor(x, y) {
+                    this.x = x;
+                    this.y = y;
+                    this.size = Math.random() * 2 + 1;
+                    this.speedX = (Math.random() - 0.5) * 3;
+                    this.speedY = (Math.random() - 0.5) * 3;
+                    this.life = 1;
+                    this.color = '#22d3ee';
+                }
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+                    this.life -= 0.02;
+                }
+                draw() {
+                    ctx.globalAlpha = this.life;
+                    ctx.fillStyle = this.color;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            window.addEventListener('mousemove', (e) => {
+                for (let i = 0; i < 2; i++) {
+                    particles.push(new Particle(e.clientX, e.clientY));
+                }
+            });
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles = particles.filter(p => p.life > 0);
+                particles.forEach(p => {
+                    p.update();
+                    p.draw();
+                });
+                requestAnimationFrame(animate);
+            }
+            animate();
+        })();
+    </script>
+</body></html>
